@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_animasi_menu/animasi%20menu/MenuRecipe.dart';
-import 'package:flutter_animasi_menu/animasi%20menu/recipe_detail_page.dart';
-import 'package:flutter_animasi_menu/animasi%20menu/recipe_data.dart';
+import 'package:flutter_animasi_menu/animasi_menu/MenuRecipe.dart';
+import 'package:flutter_animasi_menu/animasi_menu/recipe_detail_page.dart';
+import 'package:flutter_animasi_menu/animasi_menu/recipe_data.dart';
 
 class ExampleStaggeredAnimations extends StatefulWidget {
   const ExampleStaggeredAnimations({super.key});

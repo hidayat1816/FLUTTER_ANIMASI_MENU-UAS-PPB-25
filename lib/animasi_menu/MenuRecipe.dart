@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_animasi_menu/animasi%20menu/CategoryRecipePage.dart';
+import 'package:flutter_animasi_menu/animasi_menu/CategoryRecipePage.dart';
 import 'recipe_detail_page.dart';
 
 // warna tema

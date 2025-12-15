@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_animasi_menu/animasi%20menu/recipe_detail_page.dart';
+import 'package:flutter_animasi_menu/animasi_menu/recipe_detail_page.dart';
 import 'recipe_data.dart';
 
 const Color brownText = Color(0xFF4E342E);

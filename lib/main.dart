@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_animasi_menu/animasi%20menu/ExampleStaggeredAnimations.dart';
+import 'package:flutter_animasi_menu/animasi_menu/ExampleStaggeredAnimations.dart';
 
 void main() {
   runApp(
